@@ -1,6 +1,6 @@
 // ====== UBAH DI SINI ======
-const WA="6281234567890"; // nomor WhatsApp kamu, format 62xxxx tanpa + atau 0
-const PRICE={spider:23000,mobil:30000,bunny:18000,makrame:20000}; // isi harga (Rp), 0 = tidak ditampilkan
+const WA="6283854534787"; // nomor WhatsApp kamu, format 62xxxx tanpa + atau 0
+const PRICE={spider:25000,mobil:33000,bunny:20000,makrame:23000}; // isi harga (Rp), 0 = tidak ditampilkan
 // ==========================
 const IMG=["images/1.jpg","images/2.jpg","images/3.jpg","images/4.jpg","images/5.jpg","images/6.jpg","images/7.jpg","images/8.jpg","images/9.jpg","images/10.jpg","images/11.jpg","images/12.jpg","images/13.jpg","images/14.jpg"];
 const CH=[
